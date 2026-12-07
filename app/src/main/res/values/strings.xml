@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Chinese Cuisine</string>
+    <string name="splash_subtitle">A Culinary Journey Through China</string>
+    <string name="splash_tap_hint">Tap anywhere or wait to enter…</string>
+    <string name="list_title">Chinese Cuisine</string>
+    <string name="label_rating">Your Rating:</string>
+    <string name="cd_thumbnail">Food thumbnail</string>
+    <string name="cd_detail_image">Food image</string>
+
+    <!-- Food names -->
+    <string name="food1_name">Dim Sum</string>
+    <string name="food2_name">Hot Pot</string>
+    <string name="food3_name">Peking Duck</string>
+    <string name="food4_name">Lanzhou Noodles</string>
+    <string name="food5_name">Mapo Tofu</string>
+    <string name="food6_name">Dumplings (Jiaozi)</string>
+    <string name="food7_name">Tangyuan</string>
+    <string name="food8_name">Mooncake</string>
+
+    <!-- Food descriptions -->
+    <string name="food1_desc">Dim Sum (点心) is a style of Chinese cuisine prepared as small bite-sized portions of food served in small steamer baskets or on small plates. Originating in Cantonese teahouses, Dim Sum is traditionally enjoyed during brunch alongside tea (a practice called Yum Cha). Popular items include har gow (shrimp dumplings), siu mai (pork dumplings), and char siu bao (BBQ pork buns). The variety of flavors and textures makes Dim Sum a beloved social dining experience across southern China and around the world.</string>
+    <string name="food2_desc">Hot Pot (火锅) is one of China\'s most popular communal dining experiences. A simmering pot of seasoned broth is placed at the center of the table, and diners cook their own ingredients — thinly sliced meats, fresh vegetables, tofu, and noodles — directly in the boiling broth. There are many regional variations: Sichuan hot pot is famously spicy with numbing peppercorns, while Cantonese broth is mild and clear. Hot Pot is more than a meal — it is a social ritual best enjoyed with family and friends.</string>
+    <string name="food3_desc">Peking Duck (北京烤鸭) is one of China\'s most iconic dishes, with a history stretching back to the imperial era of the Ming Dynasty. The duck is air-dried, glazed with maltose syrup, and roasted in a wood-fired oven until the skin turns crispy and mahogany-colored. It is traditionally carved tableside and served with thin pancakes, spring onions, cucumber, and sweet bean sauce. The crispy skin is considered the star, while the tender meat follows. Quanjude, a restaurant in Beijing founded in 1864, remains one of the most famous destinations for this dish.</string>
+    <string name="food4_desc">Lanzhou Hand-Pulled Noodles (兰州拉面) are a staple of Northwest Chinese cuisine and one of the country\'s most recognized street foods. The noodles are hand-pulled to order — a skilled chef can stretch a single lump of dough into hundreds of thin strands in seconds. They are served in a clear beef broth seasoned with spices, topped with thinly sliced beef, white radish, fresh cilantro, and a drizzle of bright chili oil. The dish is known for its five essential qualities: clear broth, white radish, red chili, green cilantro, and yellow noodles.</string>
+    <string name="food5_desc">Mapo Tofu (麻婆豆腐) is a signature dish of Sichuan cuisine, named for the pockmarked (ma) grandmother (po) who supposedly invented it in Chengdu during the Qing Dynasty. The dish features soft silken tofu set in a bold, spicy sauce made with doubanjiang (fermented chili bean paste), minced pork or beef, garlic, and ginger. What makes it distinctly Sichuan is the use of Sichuan peppercorns, which produce a unique numbing sensation called "ma la" — simultaneously spicy and tingling on the tongue. Mapo Tofu is a beloved comfort food across China.</string>
+    <string name="food6_desc">Dumplings (饺子, Jiaozi) are one of China\'s most beloved foods, eaten year-round but especially during Chinese New Year, when families gather to fold and cook them together. A simple dough wrapper is filled with seasoned meat and vegetables — common fillings include pork and cabbage, shrimp and chive, or mushroom and glass noodles. Dumplings can be boiled, pan-fried (potstickers), or steamed. In northern China, it is tradition to hide a coin inside one dumpling; the lucky person who finds it will have prosperity in the coming year.</string>
+    <string name="food7_desc">Tangyuan (汤圆) are glutinous rice balls served in a sweet broth, traditionally eaten during the Lantern Festival (元宵节) on the 15th day of the first lunar month. The round shape symbolizes reunion and togetherness. They are filled with sweet black sesame paste, red bean paste, or peanut butter, and the soft, chewy texture contrasts beautifully with the warm broth. Tangyuan are also enjoyed during the Winter Solstice Festival (冬至). The dish carries deep cultural meaning — its name sounds similar to "reunion" (团圆, tuányuán) in Chinese.</string>
+    <string name="food8_desc">Mooncake (月饼) is the quintessential food of the Mid-Autumn Festival (中秋节), celebrated on the 15th day of the 8th lunar month when the moon is at its fullest and brightest. Round like the moon, mooncakes symbolize family reunion and completeness. Traditional mooncakes have a dense filling — lotus seed paste or red bean — often with a salted egg yolk at the center representing the full moon. The pastry shell is stamped with intricate patterns of flowers, Chinese characters, or the moon. Modern variations include snow-skin mooncakes, chocolate fillings, and even ice cream versions.</string>
+</resources>
